@@ -1,6 +1,6 @@
 # Runner benchmark report
 
-Benchmark version 6. 147 samples from 19 workflow run(s). Benchmark values are medians across samples, with the lowest to highest sample in brackets; the best median in each column is bold.
+Benchmark version 6. 150 samples from 20 workflow run(s). Benchmark values are medians across samples, with the lowest to highest sample in brackets; the best median in each column is bold.
 
 ## Runners
 
@@ -44,6 +44,7 @@ Benchmark version 6. 147 samples from 19 workflow run(s). Benchmark values are m
 | jog | `jog-4vcpu` | AMD EPYC | 4 | 15.6 | 106 | kvm | Beauharnois, CA | AS16276 OVH SAS | 3 |
 | jog | `jog-max-4vcpu` | AMD EPYC | 4 | 15.6 | 106 | kvm | Beauharnois, CA | AS16276 OVH SAS | 3 |
 | latchkey | `latchkey-medium` | AMD EPYC 7R13 Processor | 4 | 15.2 | 103 | amazon | Ashburn, US | AS14618 Amazon.com, Inc. | 3 |
+| lizard | `lizard-medium-ubuntu-2404` | Intel(R) Xeon(R) Processor @ 2.20GHz<br>Intel(R) Xeon(R) Processor @ 2.40GHz | 4 | 7.8 | 17 | kvm | Warrenton, US | AS16276 OVH SAS | 3 |
 | luxor | `luxor-ubuntu-medium-4c-8g` | AMD Ryzen 9 9950X 16-Core Processor | 4 | 7.8 | 156 | kvm | Seattle, US | AS19538 Luxor | 3 |
 | monkci | `monkci-ubuntu-24.04-4` | AMD EPYC 9B45 | 4 | 14.6 | 144 | google | North Charleston, US | AS396982 Google LLC | 3 |
 | namespace | `nscloud-ubuntu-24.04-amd64-4x8` | AMD EPYC | 4 | 7.8 | 68 | kvm + container | Ashburn, US | AS401483 Namespace Labs | 3 |
@@ -98,6 +99,7 @@ Benchmark version 6. 147 samples from 19 workflow run(s). Benchmark values are m
 | jog | `jog-4vcpu` | 107 (86.4 to 122) | $0.0043 ($0.0035 to $0.0049) | 44.1 (36.0 to 47.1) | 25.3 (20.1 to 33.8) | 5.9 (5.4 to 8.0) | 32.0 (24.9 to 32.9) | 155 (151 to 197) | 12.0 (12.0 to 13.0) | 11.9 (10.5 to 14.3) | 4.0 (3.5 to 4.0) | 13.2 (12.8 to 13.9) | 49.1 (44.0 to 58.9) | 6,060 (6,022 to 6,411) | 23,847 (16,969 to 24,472) | 19,636 (17,545 to 22,965) | 758 (667 to 1,351) | 122 (118 to 445) | 71,814 (65,473 to 77,524) | 59,597 (57,410 to 78,472) | 5,249 (4,737 to 5,399) | 82.8 (48.4 to 110) |
 | jog | `jog-max-4vcpu` | 81.4 (80.7 to 83.1) | $0.0066 ($0.0065 to $0.0067) | 33.5 (33.0 to 34.1) | 19.1 (18.4 to 20.8) | 5.2 (5.1 to 5.2) | 23.7 (23.4 to 23.9) | 141 (135 to 154) | 9.0 (9.0 to 11.0) | 11.7 (11.7 to 23.3) | 3.8 (2.8 to 4.8) | 13.3 (12.4 to 13.5) | 44.9 (44.4 to 58.3) | 6,738 (6,419 to 6,780) | 26,481 (26,363 to 26,553) | 23,161 (23,130 to 24,333) | 1,727 (1,632 to 2,336) | 430 (420 to 1,507) | 87,451 (86,498 to 88,643) | 81,644 (77,430 to 83,937) | 6,070 (5,832 to 9,094) | 110 (60.5 to 110) |
 | latchkey | `latchkey-medium` | 220 (220 to 223) | $0.0200\* | 76.9 (75.1 to 77.9) | 49.4 (48.8 to 49.5) | 13.6 (13.4 to 13.6) | 81.9 (79.7 to 83.3) | 253 (241 to 256) | 20.0 (1.0 to 49.0) | 36.1 (31.8 to 40.3) | 5.9 (5.6 to 6.5) | 4.3 (4.1 to 4.7) | 63.0 (62.3 to 63.7) | 4,076 (4,073 to 4,076) | 9,112 (9,111 to 9,114) | 21,137 (20,987 to 21,474) | 46.9 (23.0 to 131) | 131 (131 to 131) | 2,998 (2,996 to 3,082) | 2,998 (2,998 to 2,998) | 342 (338 to 343) | 441 (399 to 475) |
+| lizard | `lizard-medium-ubuntu-2404` | 227 (207 to 232) | $0.0020 ($0.0019 to $0.0021)\* | 87.6 (80.7 to 95.4) | 55.9 (48.7 to 62.1) | 15.0 (14.0 to 15.5) | 64.0 (62.3 to 65.1) | 329 (322 to 341) | 51.0 | 16.3 (15.5 to 17.0) | 8.2 (7.0 to 8.2) | 11.8 (11.6 to 12.7) | 72.1 (68.7 to 92.3) | 1,027 (972 to 1,049) | 4,070 (3,793 to 4,172) | 30,440 (25,947 to 32,281) | 2,118 (1,402 to 2,267) | 614 (357 to 698) | 205,699 (195,331 to 220,600) | 51,326 (50,385 to 60,812) | 4,097 (3,863 to 4,140) | 590 (354 to 596) |
 | luxor | `luxor-ubuntu-medium-4c-8g` | 81.6 (81.2 to 84.3) | $0.0109 ($0.0109 to $0.0113) | 32.7 (32.5 to 32.7) | 20.5 (20.5 to 23.3) | 5.0 (5.0 to 5.1) | 23.2 (23.2 to 23.3) | 111 (111 to 116) | 7.0 (7.0 to 8.0) | **2.6 (2.5 to 2.6)** | **1.6 (1.6 to 1.7)** | 3.7 (3.4 to 3.9) | **22.0 (21.9 to 22.5)** | 6,844 (6,804 to 6,868) | 26,907 (26,687 to 26,933) | 21,409 (21,335 to 21,429) | 43,449 (42,500 to 43,638) | 19,095 (18,083 to 19,114) | 636,724 (614,746 to 640,355) | **557,736 (530,319 to 567,393)** | 170,309 (132,976 to 180,348) | 543 (97.3 to 594) |
 | monkci | `monkci-ubuntu-24.04-4` | 127 (125 to 127) | $0.0240\* | 47.1 (46.2 to 47.5) | 29.8 (29.4 to 30.7) | 8.7 (8.3 to 8.9) | 40.8 (40.4 to 41.0) | 150 (149 to 151) | 10.0 | 9.5 (9.0 to 11.0) | 12.8 (11.1 to 12.8) | 27.5 (25.6 to 28.2) | 42.5 (41.9 to 43.9) | 5,122 (5,111 to 5,129) | 10,695 (10,677 to 10,719) | 31,351 (29,999 to 31,555) | 367 (367 to 367) | 367 (367 to 367) | 3,830 (3,827 to 3,834) | 3,825 (3,825 to 3,826) | 780 (754 to 843) | 523 (519 to 545) |
 | namespace | `nscloud-ubuntu-24.04-amd64-4x8` | 84.3 (78.5 to 84.4) | $0.0080 | 34.8 (30.9 to 34.9) | 19.0 (17.7 to 19.7) | 5.1 (4.9 to 5.1) | 24.8 (24.8 to 25.6) | 192 (146 to 211) | 12.0 | 3.6 (3.6 to 4.7) | 7.4 (4.7 to 7.8) | 4.1 (4.0 to 4.4) | – | 6,833 (6,721 to 6,853) | 26,210 (25,490 to 26,220) | 9,574 (8,813 to 10,477) | 4,443 (4,200 to 4,474) | 2,634 (2,424 to 2,900) | 627,833 (617,738 to 643,552) | 421,401 (405,456 to 446,359) | 54,322 (52,971 to 55,512) | 639 (627 to 695) |
@@ -127,6 +129,7 @@ Benchmark version 6. 147 samples from 19 workflow run(s). Benchmark values are m
 - `homemade-small`: Pro is $20 a month and includes $20 of running time. Hobby is free with lower limits.
 - `instabox-medium`: Pro is $20 a month and includes $20 of usage. The free plan runs one instabox-medium machine at a time.
 - `latchkey-medium`: Needs a plan: Developer is $5 a month with 2,000 free small-equivalent minutes (1,000 on this size), and extra seats are $5 a month each.
+- `lizard-medium-ubuntu-2404`: Pro costs $19 a month and includes $19 of usage.
 - `monkci-ubuntu-24.04-4`: Needs a plan: Pro is $20 a month with 5,000 2-vCPU minutes included.
 
 ## Errors
